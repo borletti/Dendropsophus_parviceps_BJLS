@@ -53,3 +53,10 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# macOS
+.DS_Store
+
+# Data and analytical outputs are archived in Zenodo
+landscape_genetics/data/
+landscape_genetics/results/
